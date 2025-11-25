@@ -1,0 +1,1419 @@
+@font-face {
+    font-family: 'Maison Neue';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Maison Neue'), url('/assets/fonts/Maison-Neue.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Maison Neue Demi';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Maison Neue Demi'), url('/assets/fonts/Maison-Neue-Demi.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Maison Neue Book';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Maison Neue Book'), url('/assets/fonts/Maison-Neue-Book.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Maison Neue Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Maison Neue Bold'), url('/assets/fonts/Maison-Neue-Bold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Maison Neue Extended Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Maison Neue Extended Bold'), url('/assets/fonts/Maison-Neue-Extended-Bold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Maison Neue Extended Extra Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Maison Neue Extended Extra Bold'), url('/assets/fonts/Maison-Neue-Extended-Extra-Bold.woff') format('woff');
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Maison Neue";
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+}
+
+.container {
+    width: 100%;
+    height: fit-content;
+}
+
+.icon-gojek {
+    height: 32px;
+    width: 112px;
+}
+
+.navbar {
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 40px;
+    background-color: rgb(16 24 32/var(--tw-bg-opacity, 1));
+}
+
+.navbar button {
+    display: none;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.navbar-menu a {
+    font-size: 18px;
+    text-decoration: none;
+    color: white;
+}
+
+.menu-item {
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    text-decoration: underline;
+}
+
+.menu-item-dropdown {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.container-menu-item-dropdown {
+    position: relative;
+}
+
+/* dropdown options */
+.container-dropdown-options {
+    display: none;
+    height: fit-content;
+    width: 230px;
+    top: 40px;
+    right: -32px;
+    border-radius: 20px;
+    position: absolute;
+    background-color: rgb(25 36 48/var(--tw-bg-opacity, 1));
+}
+
+.container-menu-item-dropdown.active .container-dropdown-options {
+    display: block;
+}
+
+.dropdown-options {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+}
+
+.dropdown-options a {
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    font-family: "Maison Neue Book";
+}
+
+/* icon-dropdown */
+
+.menu-item-icon-dropdown {
+    height: 16px;
+    width: 16px;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.container-menu-item-dropdown.active .menu-item-icon-dropdown {
+    transform: rotate(180deg);
+}
+
+.hero-desktop {
+    display: block;
+    margin-top: 100px;
+    height: auto;
+    width: 100%;
+}
+
+.hero-tablet {
+    display: none;
+}
+
+.content-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding-top: 80px;
+    padding-left: 144px;
+    padding-right: 144px;
+    padding-bottom: 40px;
+    background-color: rgb(16 24 32 / var(--tw-bg-opacity, 1));
+}
+
+.content-1 h2 {
+    font-size: 48px;
+    line-height: 64px;
+    text-align: center;
+    color: rgb(255 255 255/var(--tw-text-opacity, 1));
+    font-family: "Maison Neue Extended Bold";
+}
+
+.content-1 .button-gabung {
+    border-radius: 98px;
+    border: 1px solid rgb(0 136 13 / var(--tw-bg-opacity, 1));
+    font-size: 16px;
+    color: white;
+    background-color: rgb(0 136 13 / var(--tw-bg-opacity, 1));
+    height: 44px;
+    width: 103px;
+    padding: 0 24px;
+}
+
+.content-2 {
+    position: relative;
+}
+
+.background-content-2 {
+    display: flex;
+    position: absolute;
+    height: 166px;
+    width: 100%;
+    background-color: #101820;
+    z-index: 1;
+    align-items: flex-end;
+}
+
+.background-content-2-white {
+    position: absolute;
+    background-color: white;
+    height: 92px;
+    width: 100%;
+    z-index: 2;
+    border-top-left-radius: 96px;
+    border-top-right-radius: 96px;
+}
+
+/* .animation-content-2 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    list-style: none;
+    z-index: 3;
+    gap: 36px;
+
+} */
+
+.container-animation-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-left: 144px;
+    margin-right: 144px;
+}
+
+.container-swipper {
+    position: relative;
+    width: 1150px;
+    overflow: hidden;
+}
+
+.container-swipper-animation-content {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    z-index: 3;
+    transition: transform 0.3s ease-in-out;
+    transform: translateX(0px);
+}
+
+.animation-content {
+    flex: 0 0 364px;
+    margin-right: 20px;
+}
+
+.animation-text-swipper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+}
+
+.animation-text-swipper p {
+    text-align: center;
+    font-size: 18px;
+    font-family: "Maison Neue Book";
+}
+
+
+/* .animation-content-2 li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+}
+
+.animation-content-2 p {
+    font-size: 18px;
+    font-family: "Maison Neue Book";
+} */
+
+.hero-animation {
+    height: 140px;
+    width: 140px;
+}
+
+.swipper-button-prev {
+    padding: 12px;
+    position: absolute;
+    border: 0 white;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px rgba(16, 24, 32, .2);
+    opacity: .8;
+    cursor: pointer;
+    top: 40%;
+    left: .3%;
+    z-index: 4;
+    width: 44px;
+    height: 44px;
+}
+
+.swipper-button-next {
+    padding: 12px;
+    position: absolute;
+    border: 0 white;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px rgba(16, 24, 32, .2);
+    opacity: .8;
+    cursor: pointer;
+    top: 40%;
+    right: .3%;
+    z-index: 4;
+    width: 44px;
+    height: 44px;
+}
+
+.animation-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 24px;
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.animation-control span {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: rgb(68, 68, 68);
+    transition: background-color 0.3s ease;
+}
+
+.animation-control span.active {
+    background-color: rgb(0, 170, 19);
+    /* hijau aktif */
+}
+
+.content-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding-top: 80px;
+    padding-left: 144px;
+    padding-right: 144px;
+    padding-bottom: 40px;
+    background-color: white;
+}
+
+.content-3 h2 {
+    font-size: 48px;
+    line-height: 64px;
+    text-align: center;
+    color: black;
+    font-family: "Maison Neue Extended Bold";
+}
+
+.content-3 .button-gabung {
+    border-radius: 98px;
+    border: 1px solid rgb(0 136 13 / var(--tw-bg-opacity, 1));
+    font-size: 16px;
+    color: white;
+    background-color: rgb(0 136 13 / var(--tw-bg-opacity, 1));
+    height: 44px;
+    width: 103px;
+    padding: 0 24px;
+}
+
+.content-4 {
+    padding: 80px 0;
+}
+
+.container-content-4 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.skala-1 {
+    height: 395px;
+    width: 357px;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(124, 204, 108);
+}
+
+.skala-2 {
+    height: 395px;
+    width: 357px;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(212 139 200/var(--tw-bg-opacity, 1));
+}
+
+.skala-3 {
+    height: 395px;
+    width: 357px;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(255 174 98/var(--tw-bg-opacity, 1));
+}
+
+.skala-1 img {
+    height: 247px;
+    width: 357px;
+    transform: translateY(-80px);
+}
+
+.skala-2 img {
+    height: 247px;
+    width: 357px;
+    transform: translateY(-80px);
+}
+
+.skala-3 img {
+    height: 247px;
+    width: 357px;
+    transform: translateY(-80px);
+}
+
+.text-hero-skala {
+    margin: 0 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.text-hero-skala h3 {
+    font-size: 28px;
+    font-family: "Maison Neue Extended Extra Bold";
+    line-height: 36px;
+}
+
+.text-hero-skala p {
+    font-family: "Maison Neue Book";
+    line-height: 24px;
+}
+
+.slogan {
+    padding-top: 80px;
+    padding-bottom: 40px;
+}
+
+.slogan h2 {
+    font-size: 48px;
+    font-family: "Maison Neue Extended Bold";
+    text-align: center;
+}
+
+.container-content-5 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0 144px;
+}
+
+.content-5 {
+    height: 324px;
+}
+
+.item-content-5 {
+    width: 357px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.item-content-5 .text-content-5 {
+    height: 152px;
+}
+
+.item-content-5 img {
+    height: 32px;
+    width: 32px;
+}
+
+.item-content-5 h3 {
+    font-size: 24px;
+    font-family: "Maison Neue Bold";
+    line-height: 32px;
+}
+
+.item-content-5 p {
+    font-size: 16px;
+    font-family: "Maison Neue Book";
+    line-height: 24px;
+}
+
+.item-content-5 button {
+    width: 150px;
+    font-size: 16px;
+    font-family: "Maison Neue Demi";
+    border: 0 solid;
+    line-height: 24px;
+    border-radius: 96px;
+    padding: 12px 24px;
+    color: white;
+    background-color: rgb(0, 136, 13);
+}
+
+.text-content-5 {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 8px;
+    padding-top: 20px;
+}
+
+
+
+.content-6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 60px;
+    gap: 8px;
+}
+
+.container-swipper-content-6 {
+    overflow: hidden;
+    width: 1374px;
+    position: relative;
+    border-radius: 64px;
+}
+
+.container-content-6 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    gap: 30px;
+    transition: transform 0.5s ease-in-out;
+    transform: translateX(0px);
+}
+
+.item-content-6 {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+}
+
+.item-content-6 img {
+    height: 449px;
+    width: 672px;
+    border-radius: 64px;
+    filter: brightness(0.5);
+}
+
+.text-content-6 {
+    position: absolute;
+    padding: 40px;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    height: 100%;
+    justify-content: flex-end;
+    color: white;
+}
+
+.text-content-6 h3 {
+    font-size: 26px;
+    line-height: 36px;
+    font-family: "Maison Neue Extended Bold";
+}
+
+.text-content-6 p {
+    font-size: 18px;
+    line-height: 24px;
+    font-family: "Maison Neue Book";
+}
+
+.swipper-button-content-6 {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    padding: 0 4px;
+}
+
+.swipper-button-prev-content-6 {
+    padding: 12px;
+    position: absolute;
+    border: 0 white;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px rgba(16, 24, 32, .2);
+    opacity: .8;
+    cursor: pointer;
+    top: 47%;
+    left: .2%;
+    z-index: 4;
+    width: 44px;
+    height: 44px;
+}
+
+.swipper-button-next-content-6 {
+    padding: 12px;
+    position: absolute;
+    border: 0 white;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px rgba(16, 24, 32, .2);
+    opacity: .8;
+    cursor: pointer;
+    top: 47%;
+    right: .2%;
+    z-index: 4;
+    width: 44px;
+    height: 44px;
+}
+
+.animation-control-content-6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 24px;
+    gap: 12px;
+}
+
+.animation-control-content-6 span {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: rgb(68, 68, 68);
+    transition: background-color 0.3s ease;
+}
+
+.animation-control-content-6 span.active {
+    background-color: rgb(0, 170, 19);
+    /* hijau aktif */
+}
+
+
+/* section 7 */
+
+.content-7 {
+    width: 100%;
+    padding-top: 80px;
+    padding-bottom: 40px;
+    background-color: rgb(16 24 32/var(--tw-bg-opacity, 1));
+}
+
+.container-content-7 {
+    display: flex;
+    margin: 0 144px;
+}
+
+.container-content-7 h2 {
+    font-size: 48px;
+    line-height: 64px;
+    text-align: center;
+    color: white;
+    letter-spacing: .8px;
+    font-family: "Maison Neue Extended Bold";
+}
+
+/* content 8 */
+
+.content-8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    background-color: rgb(16 24 32/var(--tw-bg-opacity, 1));
+}
+
+.container-content-8 {
+    padding-top: 80px;
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.item-content-8-green {
+    background-color: rgb(0 140 21/var(--tw-bg-opacity, 1));
+    width: 380px;
+    height: fit-content;
+    border-radius: 24px;
+}
+
+.item-content-8-red {
+    background-color: rgb(175 39 47/var(--tw-bg-opacity, 1));
+    width: 380px;
+    height: fit-content;
+    border-radius: 24px;
+}
+
+.item-content-8-purple {
+    background-color: rgb(128 39 108/var(--tw-bg-opacity, 1));
+    width: 380px;
+    height: fit-content;
+    border-radius: 24px;
+}
+
+.hero-content-8-green {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    background-color: rgb(0 170 19 / var(--tw-bg-opacity, 1));
+    border-radius: 24px;
+}
+
+.hero-content-8-red {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 304px;
+    padding: 32px;
+    background-color: rgb(238 39 55/var(--tw-bg-opacity, 1));
+    border-radius: 24px;
+}
+
+.hero-content-8-purple {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 304px;
+    padding: 32px;
+    background-color: rgb(147 50 142/var(--tw-bg-opacity, 1));
+    border-radius: 24px;
+}
+
+.hero-content-8-green img {
+    height: 40px;
+    width: 113px;
+}
+
+.hero-content-8-red img {
+    height: 40px;
+    width: 113px;
+}
+
+.hero-content-8-purple img {
+    height: 40px;
+    width: 113px;
+}
+
+.item-content-8-green h3 {
+    font-size: 24px;
+    line-height: 36px;
+    font-family: "Maison Neue Bold";
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
+
+.item-content-8-red h3 {
+    font-size: 24px;
+    line-height: 36px;
+    font-family: "Maison Neue Bold";
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
+
+.item-content-8-purple h3 {
+    font-size: 24px;
+    line-height: 36px;
+    font-family: "Maison Neue Bold";
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
+
+.content-8 button {
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Maison Neue Demi";
+    margin-top: 68px;
+    margin-bottom: 36px;
+    padding: 0 24px;
+    height: 44px;
+    border: 0 solid;
+    border-radius: 26px;
+    background-color: rgb(0 136 13 / var(--tw-bg-opacity, 1));
+    color: white;
+}
+
+/* content 9 */
+
+.content-9 {
+    background-color: rgb(24 36 48/var(--tw-bg-opacity, 1));
+    width: 100%;
+}
+
+.container-content-9 {
+    display: flex;
+    align-items: center;
+}
+
+.container-content-9 img {
+    object-fit: cover;
+    width: 100%;
+}
+
+.wrap-text-button-content-9 {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    margin: 0 144px;
+    gap: 24px;
+}
+
+.wrap-text-button-content-9 h1 {
+    font-size: 48px;
+    line-height: 64px;
+    font-family: "Maison Neue Extended Bold";
+    color: white;
+}
+
+.button-content-9 button {
+    font-size: 16px;
+    padding: 0 24px;
+    height: 44px;
+    text-align: center;
+    font-family: "Maison Neue Demi";
+    border: 0 solid white;
+    border-radius: 96px;
+    color: black;
+}
+
+/* footer */
+
+.footer {
+    width: 100%;
+    background-color: rgb(16 24 32/var(--tw-bg-opacity, 1));
+    padding: 64px 0;
+    overflow: hidden;
+}
+
+.container-footer {
+    height: auto;
+    width: auto;
+    padding: 40px 0;
+    margin: 0 144px;
+}
+
+.container-footer img {
+    width: 112px;
+}
+
+.list-content-footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.list-content-footer svg {
+    height: 34px;
+    width: 34px;
+    fill: white;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.menu-container p {
+    font-size: 18px;
+    line-height: 27px;
+    font-family: "Maison Neue Demi";
+    color: white;
+    margin-bottom: 8px;
+}
+
+.menu-container ul {
+    list-style: none;
+}
+
+.menu-container a {
+    font-size: 16px;
+    line-height: 24px;
+    font-family: "Maison Neue Book";
+    text-decoration: none;
+    color: white;
+}
+
+.menu-container-social-app {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.menu-container-social-app p {
+    font-size: 18px;
+    line-height: 27px;
+    font-family: "Maison Neue Demi";
+    color: white;
+    margin-bottom: 8px;
+}
+
+.container-download-app {
+    display: flex;
+    flex-direction: column;
+    margin-top: 48px;
+    gap: 16px;
+}
+
+.app {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.line-footer {
+    margin: 0 144px;
+    border-width: 1px;
+    border-color: rgb(99 102 106 / var(--tw-border-opacity, 1));
+}
+
+/* footer section b */
+
+.container-footer-section-b {
+    width: 100%;
+}
+
+.menu-footer-b {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-top: 40px;
+    margin: 0 144px;
+    gap: 4px;
+}
+
+.menu-footer-b ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu-footer-b a {
+    text-decoration-line: underline;
+    color: white;
+}
+
+.dropdown-country {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-location {
+    height: 24px;
+    width: 24px;
+    fill: white;
+}
+
+.dropdown-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 32px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    height: 49px;
+    width: 341px;
+    padding: 12px 20px;
+}
+
+.dropdown-button span {
+    font-family: "Maison Neue Book";
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+.icon-dropdown {
+    height: 24px;
+    width: 24px;
+    color: white;
+}
+
+.dropdown-language {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-language {
+    height: 24px;
+    width: 24px;
+    color: white;
+}
+
+/* footer copyright */
+
+.footer-copyright {
+    margin: 0 144px;
+    padding: 40px 0;
+}
+
+.footer-copyright p {
+    font-size: 16px;
+    line-height: 20px;
+    font-family: "Maison Neue Book";
+    color: white;
+}
+
+/* responsive tablet */
+@media screen and (max-width: 920px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .navbar-menu {
+        display: none;
+    }
+
+    .navbar button {
+        display: block;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .btn-hamburger {
+        fill: white;
+        width: 32px;
+        height: 32px;
+    }
+
+    .background {
+        width: 100vw;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .hero-desktop {
+        display: none;
+    }
+
+    .hero-tablet {
+        display: block;
+        width: 100vw;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        object-fit: cover;
+    }
+
+    .content-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding-top: 80px;
+        padding-left: 78px;
+        padding-right: 78px;
+        padding-bottom: 40px;
+        background-color: rgb(16 24 32 / var(--tw-bg-opacity, 1));
+    }
+
+    .content-1 h2 {
+        font-size: 36px;
+        line-height: 54px;
+        text-align: center;
+        color: rgb(255 255 255/var(--tw-text-opacity, 1));
+        font-family: "Maison Neue Extended Bold";
+    }
+
+    .animation-text-swipper p {
+        text-align: center;
+        font-size: 16px;
+        font-family: "Maison Neue Book";
+    }
+
+    .container-animation-content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        margin: 0 76px;
+    }
+
+    .container-swipper {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .animation-content {
+        flex: 0 0 184px;
+        margin-right: 20px;
+    }
+
+    .container-content-4 {
+        display: flex;
+        justify-content: space-between;
+        margin: 0 20px;
+    }
+
+    .skala-1,
+    .skala-2,
+    .skala-3 {
+        width: 196px;
+        height: 768px;
+    }
+
+    .skala-1 img,
+    .skala-2 img,
+    .skala-3 img {
+        height: 135px;
+        width: 196px;
+    }
+
+    .slogan h2 {
+        font-size: 36px;
+        line-height: 54px;
+        font-family: "Maison Neue Extended Bold";
+        text-align: center;
+        margin: 0 76px;
+    }
+
+    .container-content-5 {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin: 0 76px;
+    }
+
+    .text-content-5 {
+        margin-bottom: 112px;
+    }
+
+    .container-swipper-content-6 {
+        width: 100%;
+        border-radius: 24px;
+        padding: 0 32px;
+    }
+
+    .container-content-6 img {
+        height: 337px;
+        width: 337px;
+        border-radius: 24px;
+    }
+
+    .swipper-button-prev-content-6 {
+        top: 45%;
+        left: 4.5%;
+    }
+
+    .item-content-6 h3 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .item-content-6 p {
+        font-size: 16px;
+    }
+
+    .swipper-button-next-content-6 {
+        top: 45%;
+        right: 4.5%;
+    }
+
+    .container-content-7 {
+        margin: 0 78px;
+    }
+
+    .container-content-7 h2 {
+        font-size: 36px;
+        line-height: 54px;
+    }
+
+    .container-content-8 {
+        width: 100%;
+    }
+
+    .item-content-8-green,
+    .item-content-8-red,
+    .item-content-8-purple {
+        width: 300px;
+        height: 408px;
+    }
+
+    .container-footer {
+        margin: 0 76px;
+    }
+
+    .app {
+        gap: 4px;
+    }
+
+    .container-download-app {
+        display: none;
+    }
+
+    .line-footer {
+        margin: 0 76px;
+    }
+
+    .menu-footer-b {
+        margin: 0 76px;
+        gap: 12px;
+    }
+
+    .menu-footer-b ul {
+        gap: 20px;
+        column-gap: 40px;
+    }
+
+    .dropdown-country {
+        gap: 8px;
+    }
+
+    .dropdown-language {
+        gap: 8px;
+    }
+
+    .icon-location,
+    .icon-language {
+        height: 52px;
+        width: 52px;
+    }
+
+    .footer-copyright {
+        margin: 0 76px;
+    }
+
+    .footer-copyright p {
+        text-align: center;
+    }
+}
+
+/* responsive mobile */
+
+@media screen and (max-width: 450px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .btn-hamburger {
+        width: 24px;
+        height: 24px;
+    }
+
+    .hero-tablet {
+        margin-top: 76px;
+    }
+
+    .content-1 {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .content-1 h2 {
+        font-size: 26px;
+        line-height: 39px;
+    }
+
+    .container-animation-content {
+        margin: 0;
+    }
+
+    .animation-content {
+        flex: 0 0 100%;
+    }
+
+    .content-3 {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .content-3 h2 {
+        font-size: 26px;
+        line-height: 39px;
+    }
+
+    .container-swipper-content-4 {
+        position: relative;
+        width: 100%;
+    }
+
+    .container-content-4 {
+        display: flex;
+        gap: 20px;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .skala-1 {
+        box-shadow: rgb(178, 229, 184) 0px 0px 32px 10px;
+    }
+
+    .skala-1,
+    .skala-2,
+    .skala-3 {
+        flex: 0 0 100%;
+        height: 386px;
+    }
+
+    .skala-1 img,
+    .skala-2 img,
+    .skala-3 img {
+        width: 313px;
+        height: 216px;
+    }
+
+    .container-swipper-btn-content-4 {
+        position: absolute;
+        top: 35%;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .swipper-button-prev-content-4 {
+        padding: 8px;
+        position: absolute;
+        border: 0 white;
+        border-radius: 50%;
+        background-color: white;
+        box-shadow: 0px 0px 10px 0px rgba(16, 24, 32, .2);
+        opacity: .8;
+        cursor: pointer;
+        left: 2%;
+        width: 36px;
+        height: 36px;
+    }
+
+    .swipper-button-next-content-4 {
+        padding: 8px;
+        position: absolute;
+        border: 0 white;
+        border-radius: 50%;
+        background-color: white;
+        box-shadow: 0px 0px 10px 0px rgba(16, 24, 32, .2);
+        opacity: .8;
+        cursor: pointer;
+        left: 90%;
+        width: 36px;
+        height: 36px;
+    }
+
+    .svg-prev-content-4,
+    .svg-next-content-4 {
+        height: 20px;
+        width: 20px;
+    }
+
+    .animation-control-content-4 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 24px;
+        gap: 12px;
+        margin: 28px 0;
+    }
+
+    .animation-control-content-4 span {
+        height: 8px;
+        width: 8px;
+        border-radius: 50%;
+        cursor: pointer;
+        background-color: rgb(68, 68, 68);
+        transition: background-color 0.3s ease;
+    }
+
+    .animation-control-content-4 span.active {
+        background-color: rgb(0, 170, 19);
+        /* hijau aktif */
+    }
+}
